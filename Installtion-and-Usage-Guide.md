@@ -46,10 +46,12 @@ After installing Nekobepass, follow these steps to configure and use it with Nek
 
    - **Enable Worker**: Turn on this option.
 
-   - **Worker Address**: Adjust the worker address with your own Cloudflare Worker address.
+   - **Worker Address**: Adjust the worker address with your own Cloudflare Worker address. You can use the [Bepass Cloudflare Worker](https://github.com/uoosef/bepass-worker) project as a reference for setting up your worker.
 
    - **Worker Clean IP:Port**: Optionally, change the IP and port for worker clean IP scanning (please note that this feature is a work in progress).
 
 For more details and advanced configuration options, refer to the [Config Options](link-to-config-options) section in the GitHub Wiki.
 
 Please note that Nekobepass is an experimental project, and its usage comes with certain risks. Use it responsibly and at your own discretion.
+
+**Hint:** Setting up your Cloudflare Worker manually using the [Bepass Cloudflare Worker project](https://github.com/uoosef/bepass-worker) is recommended for better control and customization.
